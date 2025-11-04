@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #333;
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+input[type="file"] {
+  margin: 15px 0;
+}
+
+#results {
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+
+canvas {
+  margin-top: 25px;
+}
